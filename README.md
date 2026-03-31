@@ -147,11 +147,11 @@ Loops through a list of important Linux system directories (`/etc`, `/var/log`, 
 
 **📸 Script 3 — Source Code**
 
-![Script 3 Code](screenshots/script3_code.png)
+![Script 3 Code](screenshots/script3_codepng)
 
 **📸 Script 3 — Terminal Output**
 
-![Script 3 Output](screenshots/script3_output.png)
+![Script 3 Output](screenshots/script3_outputpng)
 
 ---
 
